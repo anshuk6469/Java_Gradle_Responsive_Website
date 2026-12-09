@@ -1,4 +1,4 @@
-FROM quay.io/anshuk6469/openjdk:11 as base 
+FROM quay.io/anshuk6469/openjdk:11 AS base 
 WORKDIR /app
 COPY . . 
 RUN chmod +x gradlew
